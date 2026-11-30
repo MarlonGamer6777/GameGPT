@@ -1,4 +1,6 @@
 # GameGPT
+## Note: This project was generated using AI, since I don't know how ChatGPTs interactive messages work internally. I only modified the code after I got the base.
+
 English? [Here](https://github.com/MarlonGamer6777/gamegpt#english)
 
 The prompt is in german, but ChatGPT will respond in english!
