@@ -1,6 +1,6 @@
 # GameGPT
 
-English? [Here](https://github.com/MarlonGamer6777/gamegpt#english)
+English? [Here](https://github.com/MarlonGamer6777/gamegpt#english)\n
 The prompt is in german, but ChatGPT will respond in english!
 
 ### Deutsch
