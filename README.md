@@ -3,8 +3,6 @@
 
 English? [Here](https://github.com/MarlonGamer6777/gamegpt#english)
 
-The prompt is in german, but ChatGPT will respond in english!
-
 ### Deutsch
 Falls ChatGPT nicht direkt in der ersten Nachricht mit der GameGPT Engine antwortet, starte einen neuen Chat (alternativ kannst du versuchen ChatGPT zu überzeugen, dir doch den Code zu senden, aber ChatGPT wird die Engine wahrscheinlich dabei verändern).
 
@@ -474,6 +472,8 @@ function draw(ctx, game) {
 
 ### English
 If ChatGPT doesn't respond with the GameGPT Engine in its first answer, start a new chat (alternatively you can try convincing it to send you the interactive message, but it will probably modify the Engine).
+
+The prompt is in german, but ChatGPT will respond in english!
 
 Send this to ChatGPT:
 ```
